@@ -11,5 +11,6 @@
   "price": "",
   "availability": "available",
   "tag": "New",
-  "note": "Illustrative render only. The actual twin formation must be naturally fused, never glued; origin, internal structure, X-ray or lab report, and authenticity must be verified. No relationship outcome is promised."
+  "photoOnEnquiry": true,
+  "note": "The actual twin formation must be naturally fused, never glued; origin, internal structure, X-ray or lab report, and authenticity must be verified. No relationship outcome is promised."
 }

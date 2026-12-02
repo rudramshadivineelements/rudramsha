@@ -11,5 +11,6 @@
   "price": "",
   "availability": "available",
   "tag": "New",
-  "note": "Illustrative render only. Traditional sources differ in attribution. The actual bead’s nine complete natural faces, origin, X-ray or lab report, and authenticity must be verified before sale."
+  "photoOnEnquiry": true,
+  "note": "Traditional sources differ in attribution. The actual bead’s nine complete natural faces, origin, X-ray or lab report, and authenticity must be verified before sale."
 }

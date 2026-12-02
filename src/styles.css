@@ -55,7 +55,7 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 
 .hero-glow { position: absolute; width: 34rem; height: 34rem; right: 8%; top: 19%; border-radius: 999px; background: rgba(215, 172, 93, 0.06); filter: blur(70px); }
 .site-header { position: fixed; z-index: 50; top: 0; right: 0; left: 0; border-bottom: 1px solid rgba(248, 241, 228, .12); background: rgba(9, 29, 25, .92); box-shadow: 0 8px 30px rgba(0, 0, 0, .08); backdrop-filter: blur(16px); }
-.brand-mark { display: grid; width: 2.75rem; height: 2.75rem; flex: 0 0 auto; place-items: center; overflow: hidden; border: 1px solid rgba(215, 172, 93, .72); border-radius: 999px; background: rgba(248, 241, 228, .96); padding: .28rem; box-shadow: inset 0 0 0 1px rgba(3, 43, 85, .08), 0 5px 18px rgba(0, 0, 0, .12); }
+.brand-mark { display: grid; width: 4.75rem; height: 3.25rem; flex: 0 0 auto; place-items: center; border: 1px solid var(--gold); border-radius: .75rem; background: var(--cream); padding: .2rem; box-shadow: 0 5px 18px rgba(0, 0, 0, .18); }
 .brand-emblem { display: block; width: 100%; height: 100%; object-fit: contain; }
 .nav-link, .footer-link { transition: color 160ms ease; }
 .nav-link:hover, .footer-link:hover { color: var(--gold); }
@@ -158,6 +158,7 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 .product-image { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: .35rem; background: #0c241f; }
 .product-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 500ms ease; }
 .product-card:hover .product-image img { transform: scale(1.018); }
+.product-photo-pending { display: grid; height: 100%; place-items: center; color: var(--cream); font-size: .95rem; }
 .product-badge { position: absolute; top: 1rem; left: 1rem; border: 1px solid rgba(248, 241, 228, .2); border-radius: 999px; background: rgba(10, 30, 26, .84); padding: .55rem .75rem; color: rgba(248, 241, 228, .82); font-size: 8px; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; backdrop-filter: blur(10px); }
 .product-stock { position: absolute; top: 1rem; right: 1rem; border: 1px solid rgba(248, 241, 228, .2); border-radius: 999px; padding: .55rem .75rem; color: #f8f1e4; font-size: 8px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; backdrop-filter: blur(10px); }
 .product-stock-available { background: rgba(22, 85, 58, .88); }
@@ -210,7 +211,7 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 639px) {
   .site-header nav { height: 64px; }
-  .site-header .brand-mark { width: 2.35rem; height: 2.35rem; padding: .24rem; }
+  .site-header .brand-mark { width: 3.75rem; height: 2.65rem; }
   .site-header .font-serif { font-size: 15px; }
   .site-header .nav-actions { gap: .35rem; }
   .nav-catalog, .nav-whatsapp { min-height: 2.25rem; padding: .55rem .65rem; font-size: 8px; }

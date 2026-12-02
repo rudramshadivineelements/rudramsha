@@ -11,5 +11,6 @@
   "price": "",
   "availability": "available",
   "tag": "New",
-  "note": "Illustrative render only. Scriptural and later deity attributions vary. The actual bead’s seven complete natural faces, origin, X-ray or lab report, and authenticity must be verified; no financial result is promised."
+  "photoOnEnquiry": true,
+  "note": "Scriptural and later deity attributions vary. The actual bead’s seven complete natural faces, origin, X-ray or lab report, and authenticity must be verified; no financial result is promised."
 }

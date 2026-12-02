@@ -31,6 +31,7 @@ type Product = {
   availability: Availability;
   tag: string;
   note?: string;
+  photoOnEnquiry?: boolean;
 };
 
 const filters: { value: Category; label: string }[] = [
@@ -158,8 +159,12 @@ function Catalog() {
             <article key={product.id} className="product-card">
               <div className="product-image">
                 {/* Static catalogue images are pre-compressed WebP assets in this Vite site. */}
-                {/* oxlint-disable-next-line next/no-img-element */}
-                <img src={`../catalog/${product.image}`} width="900" height="1125" loading="lazy" alt={product.alt} />
+                {product.photoOnEnquiry ? (
+                  <p className="product-photo-pending">Photo on enquiry</p>
+                ) : (
+                  // oxlint-disable-next-line next/no-img-element
+                  <img src={`../catalog/${product.image}`} width="900" height="1125" loading="lazy" alt={product.alt} />
+                )}
                 <span className="product-badge">{product.tag} · {categoryLabels[product.category]}</span>
                 <span className={`product-stock product-stock-${product.availability}`}>
                   {availabilityLabels[product.availability]}

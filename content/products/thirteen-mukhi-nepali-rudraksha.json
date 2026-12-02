@@ -11,5 +11,6 @@
   "price": "",
   "availability": "available",
   "tag": "New",
-  "note": "Illustrative render only. The actual bead’s thirteen complete natural faces, origin, X-ray or lab report, and authenticity must be verified. No relationship or other personal outcome is promised."
+  "photoOnEnquiry": true,
+  "note": "The actual bead’s thirteen complete natural faces, origin, X-ray or lab report, and authenticity must be verified. No relationship or other personal outcome is promised."
 }

@@ -11,5 +11,6 @@
   "price": "",
   "availability": "available",
   "tag": "New",
-  "note": "Illustrative render only. The size difference and join must be natural, never glued; origin, X-ray or lab report, and authenticity must be verified. This devotional association is not a fertility, pregnancy, or medical claim."
+  "photoOnEnquiry": true,
+  "note": "The size difference and join must be natural, never glued; origin, X-ray or lab report, and authenticity must be verified. This devotional association is not a fertility, pregnancy, or medical claim."
 }
